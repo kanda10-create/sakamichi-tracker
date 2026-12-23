@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T03:20:04.226235+09:00",
+  "generatedAt": "2026-12-24T08:53:19.889084+09:00",
   "timezone": "Asia/Tokyo",
   "items": [
     {
@@ -19,7 +19,7 @@
       "applyStart": "2026-12-24T14:00:00+09:00",
       "applyEnd": "2026-12-25T14:00:00+09:00",
       "status": "未开始",
-      "url": "https://www.nogizaka46.com/s/n46/news/detail/102534?ima=2004&pri1=202612",
+      "url": "https://www.nogizaka46.com/s/n46/news/detail/102534?ima=5320&pri1=202612",
       "source": "official_news"
     },
     {
@@ -39,7 +39,7 @@
       "applyStart": "2027-01-07T14:00:00+09:00",
       "applyEnd": "2027-01-08T14:00:00+09:00",
       "status": "未开始",
-      "url": "https://www.nogizaka46.com/s/n46/news/detail/102534?ima=2004&pri1=202612",
+      "url": "https://www.nogizaka46.com/s/n46/news/detail/102534?ima=5320&pri1=202612",
       "source": "official_news"
     },
     {
@@ -49,7 +49,7 @@
       "applyStart": "2027-01-14T14:00:00+09:00",
       "applyEnd": "2027-01-15T14:00:00+09:00",
       "status": "未开始",
-      "url": "https://www.nogizaka46.com/s/n46/news/detail/102534?ima=2004&pri1=202612",
+      "url": "https://www.nogizaka46.com/s/n46/news/detail/102534?ima=5320&pri1=202612",
       "source": "official_news"
     }
   ]
